@@ -7,35 +7,5 @@
   - Cons: Look at `note 1` [here](#notes)
 - **File Per Concept** - Even smaller than a FTF. This not for a feature. You are literally testing some minute operation very quickly in this case. Or attempting to demonstrate a very small concept. To compare to FTF you would literally have `actions.js`, `component.js`, `styles.js`, and `reducer.js`.
 
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
-z
-
 #notes
 1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
