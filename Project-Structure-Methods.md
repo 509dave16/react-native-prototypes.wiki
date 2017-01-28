@@ -3,10 +3,39 @@
   - Pros: Great a for a small application that is considered one feature. Such as a package like `body-parser`
   - Cons: Does not hold up in an application where there are many features. You wouldn't want to mix the `components`, `actions`, `reducers`, and `styles` of different features all together. **HOW ConFUsinG!!!**
 - **Pods**(aka Feature First) - this is like the evolution of FTF by having file type folders for each feature. So the `authentication` feature would have the `components`, `actions`, `reducers`, and `styles` folders just like the `profile` feature would. Yaay for consistency! Hurrah!! We aren't confused about what's what anymore!!!
-  - Pros: Look at `NOTE 1` (here)[#notes]
-  - Cons: Look at `NOTE 1` (here)[#notes]
+  - Pros: Look at `note 1` [here](#notes)
+  - Cons: Look at `note 1` [here](#notes)
+- **File Per Concept** - Even smaller than a FTF. This not for a feature. You are literally testing some minute operation very quickly in this case. Or attempting to demonstrate a very small concept. To compare to FTF you would literally have `actions.js`, `component.js`, `styles.js`, and `reducer.js`.
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
+
+z
 
 #notes
-**NOTE 1**: Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
-
-- File Per Concept - Even smaller than a FTF. This not for a feature. You are literally testing some minute operation very quickly in this case. Or attempting to demonstrate a very small concept. To compare to FTF you would literally have `actions.js`, `component.js`, `styles.js`, and `reducer.js`.
+1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
