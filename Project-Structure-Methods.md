@@ -11,7 +11,7 @@
   - Pros: Look at `note 2` [here](#notes)
 - **Directory Per View** - this is similar to Directory Per Component. We now have a `Routes` directory in our `components` directory. And there is now a `views` directory at the top level. I think a view is suppose to be considered like pages in your app that you navigate between. **NOTE**: might be a nice distinction in terms of knowing where all the pages(views) exist vs the widgets/pieces(components).
   - Pros: Look at `note 2` [here](#notes)
-- **Nesting Per Concept** - this is like a more generic form of Pods. Pods is about Features, whereas AMC is more about how to rules for composing entities of a concept. And how the different concepts are able to access each other.
+- **Nesting Per Concept** - this is like a more generic form of Pods. Pods is about Features, whereas NPC is more about rules for nesting entities of a concept and accessing them.
   - Pros: Look at `note 3` [here](#notes)
 
 #notes
