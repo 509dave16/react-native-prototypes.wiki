@@ -1,0 +1,6 @@
+# Summary
+When you first start managing `state` in React, you will most likely be working with `local state`. No libraries. No redux. And this is OKAY for very simple prototypes or projects. HOWEVER, for more applications at a larger scale, you will find yourself propagating a piece of `state` down through the tree of components. This `state` propagation will pollute ever single component that's touched on the way to the components that depend on the piece of `state`. This results in the followings **CONS**:
+- Maintaining `prop` assignment for every single component in the path(s) to the dependent components
+ - This basically means that if I change the concept name of the `props` that propagate that piece of state, I will have to do a search an replace.
+ - This is **ONLY** an issue if you **CARE** about having proper naming that is not misleading(e.g. like calling a collection of resources userData when the type of the resource is really a `userSection` and not a `user`) when you are trying to drastically change some concept in your app.
+- **MOST IMPORTANTLY** - we cannot re-use these components unless we're propagating the same piece of `state` to them. Sure we could leave it `undefined`, but that's dead code lying around that could have un-intended consequences.
