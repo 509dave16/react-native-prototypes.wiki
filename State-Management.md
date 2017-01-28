@@ -17,6 +17,9 @@ When you first start managing `state` in React, you will most likely be working 
   - I don't have to build `action` creators to handle the preparation and initiation of the `action` call to the `store`
 - **Less Work** - I don't have devise and implement a `reducer`, `action`, and `action creator`
 
+## Flux
+**NOTE**: Need to add something here ... . Assuming you're thinking of `redux` which is a `flux` implementation.
+
 ## Trade-offs with Flux
 These are the trade-offs of `local state` versus a `flux` implementation:
 - `local state`
