@@ -6,6 +6,7 @@
   - Pros: Look at `note 1` [here](#notes)
   - Cons: Look at `note 1` [here](#notes)
 - **File Per Concept** - Even smaller than a FTF. This not for a feature. You are literally testing some minute operation very quickly in this case. Or attempting to demonstrate a very small concept. To compare to FTF you would literally have `actions.js`, `component.js`, `styles.js`, and `reducer.js`.
+- **Directory Per Component** - this is a slight alteration to FTF. Essentially for the file type `component` you have separate directories for each component file. This is so that you can group the `styles` and `specs` for a component in one place. You could have `actions`, `routes`, `reducers`, and other file types in the component folder if it makes sense.
 
 #notes
 1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
