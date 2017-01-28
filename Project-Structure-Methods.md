@@ -11,7 +11,10 @@
   - Pros: Look at `note 2` [here](#notes)
 - **Directory Per View** - this is similar to Directory Per Component. We now have a `Routes` directory in our `components` directory. And there is now a `views` directory at the top level. I think a view is suppose to be considered like pages in your app that you navigate between. **NOTE**: might be a nice distinction in terms of knowing where all the pages(views) exist vs the widgets/pieces(components).
   - Pros: Look at `note 2` [here](#notes)
+- **Alexis Mangin Concept(p.s. need a better name for this)** - this is like a more generic form of Pods. Pods is about Features, whereas AMC is more about how to rules for composing entities of a concept. And how the different concepts are able to access each other.
+  - Pros: Look at `note 3` [here](#notes)
 
 #notes
 1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
-2. Refer to [this](http://survivejs.com/react/advanced-techniques/structuring-react-projects/) for exposition on File Per Concept, Directory Per Concept, Directory Per Component, and Directory Per View
+2. Refer to [this](http://survivejs.com/react/advanced-techniques/structuring-react-projects/) article for exposition on File Per Concept, Directory Per Concept, Directory Per Component, and Directory Per View
+3. Refer to [this](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1#.1qhp3xbbv) article for exposition on the Alexis Mangin Concept(**p.s. need a better name for this**)
