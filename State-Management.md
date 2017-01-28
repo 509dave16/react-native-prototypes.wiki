@@ -28,4 +28,4 @@ These are the trade-offs of `local state` versus a `flux` implementation:
 
 ## Which do I choose?
 1. `local state`: small packages, projects, or prototypes
-2. `flux`: large scale projects, re-use, testing
+2. `flux`: projects that scale, re-use, testing
