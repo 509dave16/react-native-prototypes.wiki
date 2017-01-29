@@ -10,6 +10,9 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 ## Routing
 - React Navigation
 
+## Primitives
+- React Native Web
+
 ## State
 - redux
 - reselect
