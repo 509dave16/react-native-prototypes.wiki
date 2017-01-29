@@ -19,6 +19,9 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 - Jest
 - Mocha
 
+## Free Hosting
+- Heroku
+
 # React Native
 
 ## Mobile Storage
@@ -28,3 +31,7 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 - Shoutem UI
 - Nativebase
 - React Native Elements
+
+## OTA(Over the Air Updates)
+- Microsoft Code Push
+- Electrode (built on top of Code Push)
