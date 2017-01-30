@@ -34,4 +34,10 @@ These are the trade-offs of `local state` versus a `flux` implementation:
 2. `flux`: projects that scale, re-use, testing
 
 # Redux Best Practices
-blah blah
+### Naming
+- Action: `<NOUN>_<VERB>(i.e. TODO_ADD)`
+- Action Creator: `<verb><Noun>(i.e. addTodo)`
+- Selector: `get<Noun>(i.e. getTodo)`
+### Performance
+- **Memoization** - Using `redux` is great for state management so as to not pollute multiple levels of components. BUT the tricky part is that `mapStateToProps` function will effectively cause a re-render if you build a new prop object. So the key is to use `reselect` to cache the data you would like to derive.
+- **Pass Collection Ids** - Basically if a `connected` List Component was re-rendered due to one Item being updated and none of the Item Components were connected to the redux store, then there would be no `shallowComparison` calls to stop all `n` items from being rendered. So either pass an `id` to all of the Item Components connected or perform the shallow comparison yourself. **PENDING CONFIRMATION ON THIS IDEA**
