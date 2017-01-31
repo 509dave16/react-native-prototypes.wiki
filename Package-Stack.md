@@ -17,6 +17,8 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 - redux
 - reselect
 - redux-actions
+- redux-thunk
+- redux-effex
 
 ## Testing
 - Jest
