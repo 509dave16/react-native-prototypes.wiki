@@ -20,16 +20,40 @@
 This project structured appeared to be the most scalable and readable. Directory per Concept was certainly going to get hairy very quickly as we added more features. And Directory per Feature would have been fine, but without any concepts you have no idea the scale of a feature. Is it a widget? Is it a page? Is it a workflow? You have no idea. I may change the some of the conventions related to using **Nesting Per Concept** but for now this how it's going to work:
 ```
 /src
-  /components
+  /components -- common can be used by any scene
     /Button -- Example!!! This is by no means actual composition
       /images
       /locales
-      /specs
+      /__tests__
       /index.js -- we will always have this file to expose the actual component
       /styles.js
-  /scenes
-   --finish later
+    ...
+  /scenes - can have their own isolated services
+    /Home
+      /components - can be used by any concrete sub-component of the scene
+        /ButtonLike - can use Button since it's a global component
+      /services
+        /processData
+      /index.js
+      /styles.js
+    ...
+  /services
+    /geolocation
+    /storage
+      /memory
+        /redux
+      /local
+        /async-storage
+      /remote
+        /firebase
+
 ```
+Above is the gist of what our structures will look like. Makes sense to me! components, scenes, and services. I'd like to make components and scenes fall under another folder like views. But it's kind of unnecessary.
+
+### Data/Service folder notes regarding reducers
+Where do we want reducers to be placed? We would only want them to ever be tied to a particular scene or component? Maybe? No. If the state data access is isolated to a scene or a component and is not being accessed super deep in the tree, then we shouldn't even need reducers. Local state should be enough. In the case of the state not being isolated like in the case of most resources/models, we should put reducers in either the `data` or `services` folders. Not sure which makes more sense. I think of data as storage somewhere. Reducers are in a way data(structures) though too, but in memory. Do we want to have a distinction? I would hope so. The problem is that reducers also have selectors and actions that do things. Which models have to have as well? Data to me is more like just straight json files like config files. I think it's okay to differentiate by memory, local, and remote storage. We can always think later of a way to abstract the app's interactions with those different forms of storage. I think the only ones though that really need to be abstracted are remote and local. In any case let's do it!!! 
+### Notes regarding services and storage
+It's hard to draw a line between the two: services and storage. A service that is not interacting with something remote or directly related to storage of some kind is very rare. I can think of things like camera, gyroscope, etc... . However in reality, I think storage is a subset of services. Just like on Windows, where there are all these services that exist for apps to use or that autonomously do things. I'm sure there are services for storage running on Windows :) !
 
 #notes
 1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
