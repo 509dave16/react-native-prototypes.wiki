@@ -14,6 +14,23 @@
 - **Nesting Per Concept** - this is like a more generic form of Pods. Pods is about Features, whereas NPC is more about rules for nesting entities of a concept and accessing them.
   - Pros: Look at `note 3` [here](#notes)
 
+# Chosen Structure
+## Nesting Per Concept
+### Reasoning
+This project structured appeared to be the most scalable and readable. Directory per Concept was certainly going to get hairy very quickly as we added more features. And Directory per Feature would have been fine, but without any concepts you have no idea the scale of a feature. Is it a widget? Is it a page? Is it a workflow? You have no idea. I may change the some of the conventions related to using **Nesting Per Concept** but for now this how it's going to work:
+```
+/src
+  /components
+    /Button -- Example!!! This is by no means actual composition
+      /images
+      /locales
+      /specs
+      /index.js -- we will always have this file to expose the actual component
+      /styles.js
+  /scenes
+   --finish later
+```
+
 #notes
 1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
 2. Refer to [this](http://survivejs.com/react/advanced-techniques/structuring-react-projects/) article for exposition on File Per Concept, Directory Per Concept, Directory Per Component, and Directory Per View
