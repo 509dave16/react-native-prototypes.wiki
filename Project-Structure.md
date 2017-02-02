@@ -17,7 +17,7 @@
 # Chosen Structure
 ## Nesting Per Concept
 ### Reasoning
-This project structured appeared to be the most scalable and readable. Directory per Concept was certainly going to get hairy very quickly as we added more features. And Directory per Feature would have been fine, but without any concepts you have no idea the scale of a feature. Is it a widget? Is it a page? Is it a workflow? You have no idea. I may change the some of the conventions related to using **Nesting Per Concept** but for now this how it's going to work:
+This project structure appeared to be the most scalable and readable. Directory per Concept was certainly going to get hairy very quickly as we added more features. And Directory per Feature would have been fine, but without any concepts you have no idea the scale of a feature. Is it a widget? Is it a page? Is it a workflow? You have no idea. I may change the some of the conventions related to using **Nesting Per Concept** but for now this how it's going to work:
 ```
 /src
   /components -- common can be used by any scene
