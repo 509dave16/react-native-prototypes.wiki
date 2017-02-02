@@ -1,0 +1,1 @@
+To approach localization it appears that all of the displayed text in our applications would have to be stored in a json file for the US locale. Then we would have to write some that utilized a Google Translate API package to create Localization files in other languages. Then we would need a localization package in order to detect and utilize the correct locale file.
