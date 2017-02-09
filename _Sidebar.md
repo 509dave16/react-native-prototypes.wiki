@@ -1,4 +1,4 @@
-**Process**
+### Process
 - [Localization](https://github.com/509dave16/react-native-prototypes/wiki/Localization)
 - [Package Stack](https://github.com/509dave16/react-native-prototypes/wiki/Package-Stack)
 - [Project Structure](https://github.com/509dave16/react-native-prototypes/wiki/Project-Structure)
