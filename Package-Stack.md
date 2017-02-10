@@ -40,3 +40,6 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 ## OTA(Over the Air Updates)
 - Microsoft Code Push
 - Electrode (built on top of Code Push)
+
+## Upgrading
+react-native-git-upgrade
