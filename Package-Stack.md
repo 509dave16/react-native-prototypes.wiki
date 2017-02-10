@@ -42,4 +42,4 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 - Electrode (built on top of Code Push)
 
 ## Upgrading
-react-native-git-upgrade
+- react-native-git-upgrade
