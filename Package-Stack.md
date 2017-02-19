@@ -15,10 +15,11 @@ This documentation will be improved later with pros, cons, comparisons, etc..
 
 ## State
 - redux
+- react-redux
 - reselect
 - redux-actions
 - redux-thunk
-- redux-effex
+- redux-promise
 
 ## Testing
 - Jest
