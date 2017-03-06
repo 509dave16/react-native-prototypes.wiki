@@ -10,7 +10,7 @@ UI Libraries that need abstractions implemented in react-native-web
 
 1. Nativebase - Picker, Touchable Native Feedback, Interaction Manager, Status Bar, Modal
 2. Shoutem UI - Navigation Experimental, Interaction Manager, Status Bar, NavigationCardStackStyleInterpolator, NavigationCardStackPanResponder, Linking, WebView, Modal, Refresh Control, Alert, react-native-linear-gradient, requireNativeComponent(react-native-photo-view), 
-4. React Native Elements - TouchableNativeFeedback, react-native-tab-navigator(okay, doesn't use anything that's not implemented)
+3. React Native Elements - TouchableNativeFeedback
 
 UI Libraries that don't need abstractions implemented in react-native-web
 
