@@ -1,4 +1,4 @@
-#Project Structure Methods
+# Project Structure Methods
 - **FTF**(File Type First)(aka Directory Per Concept) - for the types(or concepts) of files that make sense in your application you make a folder for each(aka `reducers` folder)
   - Pros: Great a for a small application that is considered one feature. Such as a package like `body-parser`
   - Cons: Does not hold up in an application where there are many features. You wouldn't want to mix the `components`, `actions`, `reducers`, and `styles` of different features all together. **HOW ConFUsinG!!!**
@@ -71,7 +71,7 @@ Where do we want reducers to be placed? We would only want them to ever be tied 
 ### Notes regarding services and storage
 It's hard to draw a line between the two: services and storage. A service that is not interacting with something remote or directly related to storage of some kind is very rare. I can think of things like camera, gyroscope, etc... . However in reality, I think storage is a subset of services. Just like on Windows, where there are all these services that exist for apps to use or that autonomously do things. I'm sure there are services for storage running on Windows :) !
 
-#notes
+# notes
 1. Refer to [this](http://engineering.kapost.com/2016/01/organizing-large-react-applications/) article for exposition on FTF and Pods.
 2. Refer to [this](http://survivejs.com/react/advanced-techniques/structuring-react-projects/) article for exposition on File Per Concept, Directory Per Concept, Directory Per Component, and Directory Per View
 3. Refer to [this](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1#.1qhp3xbbv) article for exposition on the Nesting Per Concept
