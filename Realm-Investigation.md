@@ -13,6 +13,8 @@ This prototype is an investigation into Realm that will attempt to expose limita
 - Results from `objects`, `filtered`, and `sorted` are all live. However `subscriptions` need to be utilized in order to make use of the data that has changed.
 - Schema Version of a realm needs to be updated if the schema ever deviates due to alterations. You can retrieve the Realm files schema version using an api method.
 - In order to prevent data from being lost due to fields being deprecated, you need to define migration schemas, functions, and versions as sets in an array for each Resource/Model/Object. Probably need to expose a resource through a Model where you define the Model and it's Schema/Migration info.
+- Subscriptions at an object level are just for any changes introduced from writes. Collections however can indicated additions, deletions, and updates to the collection. This will be the mechanism for triggering Mobx or Redux actions.
+
 # Things to Investigate
 1. How well does Realm work with Mobx
 - How does Live objects work with Realm in the context of Mobx?
