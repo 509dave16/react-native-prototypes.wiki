@@ -6,3 +6,4 @@
 - [State Management](https://github.com/509dave16/react-native-prototypes/wiki/State-Management)
 
 ### Prototypes
+- [Realm Investigation](https://github.com/509dave16/react-native-prototypes/wiki/Realm-Investigation)
