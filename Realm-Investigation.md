@@ -20,6 +20,8 @@ This prototype is an investigation into Realm that will attempt to expose limita
 - How does Live objects work with Realm in the context of Mobx?
 - How should we provide Object and Object Collections on a Store? toJS/Serialized? Or as is?
 - Is Mobx even necessary?
+- Paradigm for Linear Migrations
+- Visitor Paradigm for cross relationship querying/aggregation
 
 2. ....
 
