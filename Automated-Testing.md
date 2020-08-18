@@ -1,9 +1,12 @@
-#Index
+# Index
+
 1. [Summary](#Summary)
 2. [Testing Solution Factors](#Testing-Solution-Factors)
 3. [Backend Testing](#Backend-Testing)
 4. [Frontend Testing](#Frontend-Testing)
-#Summary 
+
+# Summary
+
 We definitely need coverage on both ends of the platform. So we need testing done for the frontend and the backend. We also have different factors to consider for each end as we seek to find solutions.
 
 # Testing Solution Factors
@@ -20,15 +23,15 @@ We definitely need coverage on both ends of the platform. So we need testing don
 ## Backend Specific
 - *GraphQL Support*
 
-#Backend Testing
+# Backend Testing
 
-##API Testing
+## API Testing
 We have a Postman account which has support defining GraphQL requests. This could be used for test coverage and stress testing of our GraphQL API. As well as for a few non-GraphQL endpoints that we have.
 
-##Unit Testing
+## Unit Testing
 I would say that at minimum for unit tests on the backend, we need coverage for the Stripe order fulfillment and connect oauth callbacks. Since we won’t necessary be able to mock the callback requests from Stripe for API testing. These callback endpoints can be found in `server/lib/routers/payments.js`
 
-#Frontend Testing
+# Frontend Testing
 The following could be done manually or automated:
 - **UX/UI Testing**
 - **Performance Testing**
