@@ -31,7 +31,7 @@ We have a Postman account which has support defining GraphQL requests. This coul
 ## Unit Testing
 I would say that at minimum for unit tests on the backend, we need coverage for the Stripe order fulfillment and connect oauth callbacks. Since we won’t necessary be able to mock the callback requests from Stripe for API testing. These callback endpoints can be found in `server/lib/routers/payments.js`
 
-# Frontend Testing
+# E2E Testing
 The following could be done manually or automated:
 - **UX/UI Testing**
 - **Performance Testing**
