@@ -36,7 +36,7 @@ The following could be done manually or automated:
 - **UX/UI Testing**
 - **Performance Testing**
 
-## Live/Manual/Interactive Overview
+## Manual Overview
 Just need a Device Farm for manual testing. Tends to priced by slots or minutes. With slot pricing being fairly high.
 - Browserstack is the cheapest option while being unlimited but has a limited device selection. And if we wanted to have more than 1 active user at a time we would need to go from $40 to $130 to have up to 5 active users.
 - Experitest is basically the same pricing as Browserstack. $59 month to month for 1 user. $179 for up to 5 users. But they have the device selection that we need, which I believe supports more brands than Kobiton.
@@ -48,6 +48,7 @@ Just need a Device Farm for manual testing. Tends to priced by slots or minutes.
 Automation for functional mobile tests is achieved by writing or generating test scripts that are capable of driving the application. For our use case, we will most likely be generating Appium scripts. So first off we need an editor/recorder for writing the test scripts. Secondly we need a service that hosts the devices that these test scripts be executed against.
 
 ### Recorders
+- *Kobiton* - Free. https://kobiton.com/scriptless-test-automation
 - *Appium Studio* - Free. Desktop App. With Enterprise paid month to month option for enterprise support and executing tests on remote devices from the app.
 - *Appium Desktop* - Free. Desktop App. Integrates with `Sauce Labs`, `Headspin`, `BitBar`, `Perfecto`, `TestingBot`, `BrowserStack`, `Kobiton`, and `pCloudy.com` for recording on device clouds.
 - *Katalon Studio* - Free. Desktop App. Paid Month to Month option for full feature set to include other types of testing. They also have volume and bundled licenses options. Integrates with Kobiton, SauceLabs, and Browserstack.
